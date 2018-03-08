@@ -5,6 +5,9 @@ Welcome to the lynmax wiki!
 * `roslaunch lynmax base_control.launch.xml use_teb:=false`
 ### joystick:
 * xbox:
+* install_command
+* `sudo apt-get install ros-kinetic-teleop-twist-joy `
+* `sudo apt-get install ros-kinetic-joystick-drivers `
 * `roslaunch lynmax Lynmax_RaceCar_xbox_teleop.launch`
 1. config file (xbox_joy_teleop.yaml) can change the max speed and angle
 2. use push "Button of left stick" and move  "left stick" to control the car, release  "Button of left stick" 					  and push "RB Button" with move "left stick" to control the car to have higer speed.
